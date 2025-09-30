@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 20px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.titulo {
+  font-size: 2rem;
+  color: #333;
+}
+
+.carrinho {
+  position: relative;
+  font-size: 1.8rem;
+  display: inline-block;
+}
+
+.icone {
+  font-size: 2rem;
+  color: #198754;
+}
+
+.contador {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #dc3545;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 50%;
+  line-height: 1;
+  min-width: 20px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* sempre 2 colunas */
+  gap: 20px;
+  justify-items: center;
+}
+
+
